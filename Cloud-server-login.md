@@ -14,7 +14,12 @@ like linux or mac weather it is in cloud or network.
 ## Step 4. Click on open the page will look like this, This is called as terminal
 <img width="1304" height="775" alt="image" src="https://github.com/user-attachments/assets/a5efbf6b-f4f1-41e7-a719-f2245a5c9f3d" />
 
-##Step 5. enter the login name and press enter, after that put password and again press 
+##Step 5. enter the login name and press enter, 
+<img width="1304" height="775" alt="image" src="https://github.com/user-attachments/assets/faa7a5d5-8a89-4e94-b524-357ebd646b13" />
+
+## Step 6. after that put password and again press enter in lunux the curser will not move 
+<img width="1305" height="766" alt="image" src="https://github.com/user-attachments/assets/483fd9cf-92a7-4682-a01c-950855483991" />
+
 
 
 
