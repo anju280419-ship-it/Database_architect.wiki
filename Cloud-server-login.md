@@ -11,3 +11,10 @@ like linux or mac weather it is in cloud or network.
 ## step 3. enter the public ip. which is provided by the service provider, for SSH the port is usually 22 by default. then enter saved sessions name and click on save to access in future.
 <img width="891" height="842" alt="image" src="https://github.com/user-attachments/assets/ae7ab961-cdc0-4604-acb3-b811fc1761fb" />
 
+## Step 4. Click on open the page will look like this, This is called as terminal
+<img width="1304" height="775" alt="image" src="https://github.com/user-attachments/assets/a5efbf6b-f4f1-41e7-a719-f2245a5c9f3d" />
+
+##Step 5. enter the login name and press enter, after that put password and again press 
+
+
+
