@@ -15,11 +15,11 @@ To display the calendar of the year 2026 the command is cal 2026
 
 4. Run a command to display the current system date and time.
 To display the current system date and time the command is date
-<img width="500" height="254" alt="image" src="https://github.com/user-attachments/assets/e2375665-1ef2-4727-a2f8-c363d63ab902" />
+<img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/e2375665-1ef2-4727-a2f8-c363d63ab902" />
 
 5. Create a directory named training in your home directory.
 To create a directory name training in home directory is mkdir dictoryname
-<img width="500" height="295" alt="image" src="https://github.com/user-attachments/assets/b74152c7-42ea-40a3-b644-27df7c9bf1a4" />
+<img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/b74152c7-42ea-40a3-b644-27df7c9bf1a4" />
 
 
 
