@@ -11,7 +11,7 @@ To display the current month calendar the command is cla 12 2025
 3. Run a command to display the calendar of the year 2026
 
 To display the calendar of the year 2026 the command is cal 2026
-<img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/fdbf07a6-c619-47a5-ad0e-e80e8f5feab6" />
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/fdbf07a6-c619-47a5-ad0e-e80e8f5feab6" />
 
 4. Run a command to display the current system date and time.
 To display the current system date and time the command is date
