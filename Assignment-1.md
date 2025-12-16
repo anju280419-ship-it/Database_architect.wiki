@@ -14,12 +14,24 @@ To display the calendar of the year 2026 the command is cal 2026
 <img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/fdbf07a6-c619-47a5-ad0e-e80e8f5feab6" />
 
 4. Run a command to display the current system date and time.
+
 To display the current system date and time the command is date
 <img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/e2375665-1ef2-4727-a2f8-c363d63ab902" />
 
 5. Create a directory named training in your home directory.
+
 To create a directory name training in home directory is mkdir dictoryname
 <img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/b74152c7-42ea-40a3-b644-27df7c9bf1a4" />
+
+6. Create the directory path /oracle/app/data in one single command.
+
+To create the directory path /oracle/app/data in one single command is 
+
+7. Change your current location to training directory
+
+To change the current location to training directory is cd training
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/5ffb199b-925a-466c-8b24-7135667011ce" />
+
 
 
 
