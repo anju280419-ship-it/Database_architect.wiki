@@ -39,6 +39,7 @@ To change the current location to training directory is cd training
 10. Move to the previous working directory.
 
 The previous working directory is cd ..
+<img width="1745" height="402" alt="image" src="https://github.com/user-attachments/assets/c9acdaee-edf7-4c03-b548-81afec644d80" />
 
 
 11. Display the present working directory.
