@@ -30,7 +30,7 @@ To create the directory path /oracle/app/data in one single command is
 7. Change your current location to training directory
 
 To change the current location to training directory is cd training
-<img width="700" height="100" alt="image" src="https://github.com/user-attachments/assets/5ffb199b-925a-466c-8b24-7135667011ce" />
+<img width="600" height="100" alt="image" src="https://github.com/user-attachments/assets/5ffb199b-925a-466c-8b24-7135667011ce" />
 
 
 
