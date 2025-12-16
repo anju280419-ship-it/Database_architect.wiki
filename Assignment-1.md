@@ -46,7 +46,7 @@ The previous working directory is cd ..
 11. Display the present working directory.
 
 The present working directory is PWD
-<img width="700" height="150" alt="image" src="https://github.com/user-attachments/assets/b5f58091-d95c-4a07-9890-377fdeca9e1a" />
+<img width="700" height="100" alt="image" src="https://github.com/user-attachments/assets/b5f58091-d95c-4a07-9890-377fdeca9e1a" />
 
 
 
