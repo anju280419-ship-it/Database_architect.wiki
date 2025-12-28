@@ -1,4 +1,4 @@
- ls -l  #shows detailed information
+# ## #  ls -l  #shows detailed information
 
  Output:
  -rw-r--r--  1 arun dev 2048 Aug 12 10:30 app.js
@@ -16,3 +16,21 @@
  ls -d */   # Shows directory only.
  ls -ld */  # Only directories with details.
  ls -lR     # To see tree structure.
+
+
+## **file creation**
+
+ touch u001              # A fill will be created with u001 name inside current directory
+ touch file1 file2 ...   # This will create multiple files at one time.
+ touch -c file           # Update file timestamp without changing its content
+
+## **Long List Commands**
+ l  → list or long details
+ p  → path
+ h  → easy-to-read size (Kb, Mb, Gb)
+ a  → all (including hidden)
+ t  → sort by time
+ r  → reverse order
+ R  → inside folders also
+ d → directory
+ * → everything
