@@ -1,24 +1,27 @@
-SQL: DDL(Create, Alter, Truncate , drop), DML (Insert, Delete, update), TCL (Commit, Rollback), Script in sql
-Agnivo102 edited this page 12 hours ago · [6 revisions](https://github.com/Agnivo102/Database_Architect/wiki/SQL:-DDL(Create,--Alter,-Truncate-,-drop),-DML-(Insert,-Delete,-update),-TCL-(Commit,-Rollback),-Script-in-sql/_history)
-DDL:
-Create:
+**DDL:**
+
+**Create:**
+
 Create table emp1
 
 ( empno number // if written like this then it will only allow value upto 13 digit number. As we don't need as many we will use number(3) ename char(10), Salary number (6) // or salary(6, 2) 6 is the number of digits allowed. 2 is the allowed decimal places. );
 
-With char(10)
+**With char(10)**
+
 **Internally for each and every record or row it creates a space. With char 10 it will create 10 space. Each space is 1 byte. Now we store a data for example raj. This name will require 3 bytes(each character in a cell 1 byte). But the remaining 7 bytes space will be blank but it will be occupied by char 10. **
 
 Now this space wastage is negligible. But for example in big enterprises if 7 byte is wasted for each record then thats a huge wastage as they have trillions of record.
 
-With varchar(10).
+**With varchar(10).**
+
 **This will allocate 10 space also. After entering raj in that space the remaining blank 7 bytes will not occupied by varchar2. **
 
 **But lets say after 4 months that data is changed to raj sharma. Now this will occupy the total 10 bytes which was originally allocated to the data. But if data more than 10 bytes were entered then it will show an error. **
 
 **This is the difference between char and varchar. Char is static while varchar is dynamic. **
 
-With varchar2(10).
+**With varchar2(10).**
+
 **This will allocate 10 space also. After entering raj in that space the remaining blank 7 bytes will not occupied by varchar2. **
 
 **But lets say after 4 months that data is changed to raj sharma. Now this will occupy the total 10 bytes which was originally allocated to the data. But if data more than 10 bytes were entered then it will show an error. **
@@ -27,33 +30,46 @@ With varchar2(10).
 
 With varchar a maximum of 2000 can be taken but with varchar2 4000 maximum can be taken.
 
-Create a table:-
-Create table emp1 ( empno number(3), ename varchar2(40), Salary number (6) );
+**Create a table:-**
 
+Create table emp1 ( empno number(3), ename varchar2(40), Salary number (6) );
 
 <img width="409" height="222" alt="image" src="https://github.com/user-attachments/assets/1386b8eb-0af8-4316-9ba1-514c91f0a3e2" />
 
-Changing an existing table structure:-
-Add a new column:-
-Alter table emp1 add doj date;
-image
+**Changing an existing table structure:-**
+
+**Add a new column:-**
+
+**Alter table emp1 add doj date;**
+
+<img width="718" height="483" alt="image" src="https://github.com/user-attachments/assets/32e6647b-958c-41f2-819f-42b5147dd2a5" />
+
 **A new column doj with datatype date is added. **
 
-Rename a column:-
+**Rename a column:-**
+
 Alter table emp1 rename column salary to sal;
-image
-Remove a column:-
-Alrer table emp1 drop column doj;
+
+<img width="742" height="290" alt="image" src="https://github.com/user-attachments/assets/a22bbdc6-ad1b-4a8f-8b79-235a5584b0a8" />
+
+******Remove a column:-******
+
+**Alrer table emp1 drop column doj;**
+
 <img width="727" height="265" alt="image" src="https://github.com/user-attachments/assets/0c5003b5-d17b-4a03-ae2e-d5b447f34001" /
 
-**Added it again. **
+****Added it again. ****
 
-Alter table add doj number(6);
-image
-**But by mistake added it as number instaed of date. **
+**Alter table add doj number(6);**
 
-Modify the type of a column:-
+<img width="654" height="295" alt="image" src="https://github.com/user-attachments/assets/4fd6458f-9e56-458d-8200-a46a05508a5a" />
+
+****But by mistake added it as number instaed of date. ****
+
+**Modify the type of a column:-**
+
 Alter table emp1 modify doj date;
+
 image
 The doj column again becomes date type.
 
