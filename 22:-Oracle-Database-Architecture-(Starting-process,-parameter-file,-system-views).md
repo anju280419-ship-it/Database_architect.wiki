@@ -30,15 +30,19 @@
 
 **If both spfile and pfile got deleted then we can create them from the memory as they exist in the database memory when it got started.**
 
- **Create spfile from memory;****Create spfile from memory;**
+**Create spfile from memory;**
 
-**Process of starting up database:-**
+# **Process of starting up database:-**
 
-**Startup no mount:-** In this state server reads the parameter file (by default it reads spfile, if it's not present then it will read pfile) and create the blank structure of System global area in memory. Parameter file has all the sizes of different parts of system global area. From there it creates them in memory. It starts all the background processes.
+**1. Startup no mount:-** In this state server reads the parameter file (by default it reads spfile, if it's not present then it will read pfile) and create the blank structure of System global area in memory. Parameter file has all the sizes of different parts of system global area. From there it creates them in memory. It starts all the background processes.**
 
-**Startup mount: **alter database mount: reads control file. Parameter has their path. From there it will read the control files. If the multiple control files has different contents then the database will also not start. From there the server learns that what data files are present in database as the control files has the metadata of the data files.
+**2. Startup mount: **alter database mount: reads control file. Parameter has their path. From there it will read the control files. If the multiple control files has different contents then the database will also not start. From there the server learns that what data files are present in database as the control files has the metadata of the data files.**
 
-**Open state:-** In open state server reads the data files. If any data file is missing physically which are written in control file then it will also not start. Shutdown immediate PS -ef | grep prod
+**Open state:- In open state server reads the data files. If any data file is missing physically which are written in control file then it will also not start. **
+
+Shutdown immediate PS -ef | grep prod
+
+<img width="992" height="247" alt="image" src="https://github.com/user-attachments/assets/9ab9c3ff-2468-4fc8-8dcd-85136d6b0669" />
 
 **No output.**
 
@@ -46,21 +50,33 @@
 
 **PS -ef | grep prod**
 
-**Many output.**
+<img width="605" height="716" alt="image" src="https://github.com/user-attachments/assets/0f8d8d1d-1d89-4053-82ed-d121a2cb6c3f" />
 
-**Dbwn there can be multiple the number states which number they are.**
+**Many output. Many processes of prod database.**
 
-**Alter database mount;**
+<img width="605" height="716" alt="image" src="https://github.com/user-attachments/assets/9f3350f4-126d-4db0-9aeb-032032f4a8c0" />
+
+**All the background processes like log writer, checkpoint and database writer. DBWn there can be multiple the number states which number they are.**
+
+# **Alter database mount;**
+
+<img width="290" height="127" alt="image" src="https://github.com/user-attachments/assets/2f0e2152-3795-49c6-8973-b4e762a72cc8" />
+
 
 **Mount state server read control file..**
 
 **Alter database open;**
+
+<img width="368" height="116" alt="image" src="https://github.com/user-attachments/assets/948bc857-5227-48be-bbf9-01349924c527" />
+
 
 **Open state**
 
 **Startup command has these 3 process run together.**
 
 **Show parameter control_files;**
+
+<img width="733" height="182" alt="image" src="https://github.com/user-attachments/assets/ad536837-296f-4278-92c5-be3e7832e2e9" />
 
 **2 types of vew;**
 
@@ -70,7 +86,12 @@
 
 **desc v$datafile**
 
+<img width="737" height="486" alt="image" src="https://github.com/user-attachments/assets/b9c1c8b3-5c55-4b93-af4d-a1b4053f70eb" />
+
+
 **desc dba_data_file**
+
+<img width="780" height="387" alt="image" src="https://github.com/user-attachments/assets/2b9d3223-42ce-48f3-92d8-1cbee81e09f9" />
 
 **Select name, open_mode from v$database; Startup mount; Alter database open;**
 
