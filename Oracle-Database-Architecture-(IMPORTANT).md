@@ -198,7 +198,7 @@ Lets say the salary of the 102's was 10000. The server process changes it to 150
 
 **When the commit is done the the backgroup process CKPT tell the background process DBWn to write all the dirty blocks from the database buffer cache to the data file. If the user rollbacks the record from undotbs01.db gets erased and the lock gets removed from the original records in the data file and the dirty block gets removed from database buffer cache.**
 
-<img width="1888" height="580" alt="image" src="https://github.com/user-attachments/assets/6320bf17-84e7-4eb7-b2d0-2f30625a29ea" />
+<img width="3000" height="450" alt="image" src="https://github.com/user-attachments/assets/6320bf17-84e7-4eb7-b2d0-2f30625a29ea" />
 
 **See when the database is started the RAM gets divided into this area as the architecture like the system global area, database buffers, redo buffers:**
 
