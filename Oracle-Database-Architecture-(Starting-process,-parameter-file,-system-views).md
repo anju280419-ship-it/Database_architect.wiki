@@ -1,4 +1,27 @@
 
+# **What is parameter file**
+
+**A parameter file is a file that stores the settings and configuration values of a database.**
+# **It tells the database :**
+**1. How much memory to use**
+
+**2. what the database name is******
+
+**3. How many users can connect**
+
+**4. Where important files are located**
+
+**5. How background processes should run**
+
+# **Parameter Files = Database settings file**
+
+**In Oracle Database When Oracle starts, it first reads the paramater file. If the parameter file is missing or incorrect the database will not start.**
+
+#  Types of Perameter Files :
+
+**1. PFILE  - It is a simple text file**
+
+**2. SPFILE - It is a Binary file**
 
 # **Process of starting up database:-**
 
